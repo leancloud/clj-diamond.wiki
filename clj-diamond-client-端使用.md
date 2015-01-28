@@ -2,8 +2,6 @@
 
     `[clj-diamond/clj-diamond "0.1.1-SNAPSHOT"]`
 
-    `:repositories {"avos" "http://maven.mei.fm/nexus/content/repositories/snapshots/"}`
-
     并确保你有一个 `server` 端
 
 
