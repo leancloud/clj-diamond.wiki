@@ -23,9 +23,6 @@ diamond 安装
     - `HTTP_URI_FILE = "/diamond-server/config.co"`
     - `CONFIG_HTTP_URI_FILE = "/diamond-server/diamond"` 此文件在 `tomcat` 中的 `webapps` 中的 `diamond-server` 中，为server的ip列表，
     - `HTTP_URI_LOGIN = "/diamond-server"`
-    - `DEFAULT_USERNAME = "abc"`
-    - `DEFAULT_PASSWORD = "123"`
-    - 并在 hosts 文件中加入 `diamond-server-ip a.b.c` etc `127.0.0.1 a.b.c`
 
 4. 安装 `tomcat7` `maven`
 
